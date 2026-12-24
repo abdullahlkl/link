@@ -12,34 +12,41 @@ a { color: #1565C0; }
 </head>
 <body>
 <h1>Privacy Policy — Exposure Healthy Food Scanner</h1>
-<p><strong>Effective date:</strong> 20 November 2026</p>
+<p><strong>Effective date:</strong> 25 December 2026</p>
 <p><strong>App:</strong> Exposure (package name: com.botapp.exposure)</p>
 <p><strong>Developer:</strong> Bot App</p>
 <p>This Privacy Policy explains what information the Exposure app ("the App") handles, why, and the choices you have. By using the App you agree to this policy.</p>
 <h2>1. The short version</h2>
-<p>Exposure is a food scanner. Scan a barcode, type it, search a product name, or photograph a product, and the App shows a 0–100 health score with a plain-English breakdown. The App needs <strong>no account and no sign-up</strong>, and <strong>we (the developer) collect no personal information and receive no data from your device</strong>. Your scan history is stored only on your phone. The only third-party data processing in the App is:</p>
+<p>Exposure is a food scanner. Scan a barcode, type it, search a product name, or use AI Label Reader on a product photo, and the App shows a 0–100 health score with a plain-English breakdown. The App needs <strong>no account and no sign-up</strong>, and <strong>we (the developer) collect no personal information and receive no data from your device</strong>. Your scan history, saved products and allergen choices are stored only on your phone. Third-party data processing in the App is:</p>
 <ul>
-<li>product lookups through <strong>Open Food Facts</strong> (the public product database), described in section 3; and</li>
-<li>advertising through <strong>Google AdMob</strong>, described in section 5.</li>
+<li>product lookups through <strong>Open Food Facts</strong>, <strong>USDA FoodData Central</strong> and <strong>UPCitemdb</strong>, described in section 3;</li>
+<li>AI label reading through <strong>Google Gemini via Firebase AI Logic</strong>, only when you tap AI Label Reader, described in section 4; and</li>
+<li>advertising through <strong>Google AdMob</strong>, described in section 6.</li>
 </ul>
 <h2>2. Information stored on your device only</h2>
 <p>The App stores the following <strong>locally on your device</strong> so it can work:</p>
 <ul>
 <li>your scan history and saved products</li>
+<li>your allergen choices for allergen alerts</li>
 <li>your language and display choices</li>
-<li>the date of your last shown ad (used only to keep ads to at most one every 3 minutes) and whether the in-app review prompt has been shown</li>
+<li>the date of your last shown ad (used only to keep ads to at most one every 3 minutes), AI daily-use count, and whether the in-app review prompt has been shown</li>
 </ul>
 <p>This data <strong>never leaves your device</strong> and is <strong>never sent to us or to any server</strong>. It is deleted permanently when you uninstall the App or clear the App's storage in your device settings.</p>
-<h2>3. Product lookups — Open Food Facts</h2>
-<p>To show you a product, the App sends the scanned barcode number, or the product name you typed or searched for, to <strong>Open Food Facts</strong> (<a href="https://us.openfoodfacts.org">https://us.openfoodfacts.org</a> and <a href="https://world.openfoodfacts.org">https://world.openfoodfacts.org</a>), a public, community-built product database published under the Open Database Licence (ODbL). Open Food Facts returns the product's name, ingredients, nutrition facts and Nutri-Score grade, which the App uses to calculate the score <strong>on your phone</strong>.</p>
+<h2>3. Product lookups — Open Food Facts, USDA and UPCitemdb</h2>
+<p>To show you a product, the App sends the scanned barcode number, or the product name you typed or searched for, to:</p>
 <ul>
-<li>Only the barcode number or search term is sent. No name, email, account, location, photo, or device identifier is sent with it.</li>
-<li>Your photos are <strong>never</strong> sent to Open Food Facts or to anyone else. Barcode reading, label reading and food identification from a photo are done on your device by Google ML Kit (see section 4).</li>
-<li>Open Food Facts is operated by a third party with its own privacy policy, which we do not control: https://world.openfoodfacts.org/privacy</li>
+<li><strong>Open Food Facts</strong> (<a href="https://us.openfoodfacts.org">https://us.openfoodfacts.org</a> and <a href="https://world.openfoodfacts.org">https://world.openfoodfacts.org</a>), a public, community-built product database published under the Open Database Licence (ODbL);</li>
+<li><strong>USDA FoodData Central</strong> (U.S. Department of Agriculture), for additional product and nutrition data in name search; and</li>
+<li><strong>UPCitemdb</strong>, only when a scanned barcode is not found in Open Food Facts, to look up a possible product name for that barcode.</li>
 </ul>
-<h2>4. Camera and photos</h2>
-<p>The App uses your camera to scan barcodes, and can use a photo you take or pick from your gallery to check a product. Photos and camera frames are processed <strong>on your device only</strong> (Google ML Kit barcode scanning, text recognition and image labeling). They are <strong>not uploaded, stored on any server, or shared with us or anyone else</strong>. The App does not access photos you have not chosen: gallery picks use the Android system photo picker, which hands the App only the photo you select.</p>
-<h2>5. Advertising — Google AdMob</h2>
+<p>These services return product name, ingredients and nutrition facts, which the App uses to calculate the score <strong>on your phone</strong>. Only the barcode number or search term is sent. No name, email, account or location is sent with it. These services are operated by third parties with their own privacy policies, which we do not control.</p>
+<h2>4. Camera, photos and AI Label Reader</h2>
+<p>The App uses your camera to scan barcodes, and can use a photo you take or pick from your gallery to check a product. Barcode reading, label text recognition and food identification in Photo Check are done <strong>on your device</strong> by Google ML Kit.</p>
+<p><strong>AI Label Reader is different and optional:</strong> only when you tap AI Label Reader and take a photo, that photo — and the scanned barcode number, if you came from a not-found barcode — is sent over an encrypted connection to <strong>Google Gemini through Firebase AI Logic</strong> so the AI can read the product or ingredients label. The AI returns text (product name, ingredients, allergens and nutrition numbers visible in the photo); the App then calculates the score on your phone. We do not receive or store your photo. Google processes the photo under Google's privacy policy: https://policies.google.com/privacy</p>
+<p>If you never tap AI Label Reader, no photo leaves your device. The App does not access photos you have not chosen: gallery picks use the Android system photo picker, which hands the App only the photo you select.</p>
+<h2>5. Allergen alerts</h2>
+<p>You may choose your allergens in Settings. The App compares them with product ingredients and allergen data on your phone and shows an alert. Your allergen choices are stored only on your device and are never sent to us or to any server. Allergen data can be incomplete; always check the product label before eating.</p>
+<h2>6. Advertising — Google AdMob</h2>
 <p>The App is free and supported by ads provided by <strong>Google AdMob</strong> (Google Mobile Ads SDK). Ads are interstitials shown only when you switch between the main menu screens (Home, History, Saved, Settings), at most once every 3 minutes. To serve and measure ads, Google may collect and process data such as:</p>
 <ul>
 <li>device identifiers, including the Android Advertising ID</li>
@@ -54,27 +61,28 @@ a { color: #1565C0; }
 <li>How Google uses information from sites or apps that use its services: https://policies.google.com/technologies/partner-sites</li>
 </ul>
 <p><strong>Your ad choices:</strong> You can reset your Advertising ID or opt out of ad personalisation at any time in your device settings (for example: Settings → Privacy → Ads, or Settings → Google → Ads — the exact path varies by device and Android version). If you opt out, you will still see ads, but they may be less relevant.</p>
-<h2>6. Information we do NOT collect</h2>
+<h2>7. Information we do NOT collect</h2>
 <p>We do not collect, store, or have access to:</p>
 <ul>
 <li>your name, email address, phone number, or any account information</li>
 <li>your location</li>
-<li>your contacts, files, microphone, or photos (see section 4)</li>
-<li>your scan history or saved products (these stay on your device — see section 2)</li>
-<li>any health information about you — the App shows information about <em>products</em>, not about you, and you enter no health data into it</li>
+<li>your contacts, files or microphone</li>
+<li>your scan history, saved products or allergen choices (these stay on your device — see section 2)</li>
+<li>any health information about you — the App shows information about <em>products</em>, not about you</li>
 </ul>
-<h2>7. Scores are information, not medical advice</h2>
-<p>Scores, flags, Meat Check and Vegan/Vegetarian status are information calculated from the product label and the Open Food Facts database. They are <strong>not medical advice</strong> and do not diagnose, treat or prevent any condition. Product data can be incomplete or out of date; always check the product's own label, especially for allergies. If you have a health condition or allergy, follow your doctor's advice.</p>
-<h2>8. Data security</h2>
-<p>Scan data stored by the App is kept in the App's private storage on your device, protected by Android's app sandbox. All network requests made by the App use encrypted (HTTPS) connections; the App does not use cleartext traffic.</p>
-<h2>9. Children's privacy</h2>
-<p>The App is a general-audience food information tool and is not directed at children under 13. We do not knowingly collect personal information from anyone (see sections 2–6).</p>
-<h2>10. Changes to this policy</h2>
+<h2>8. Scores are information, not medical advice</h2>
+<p>Scores, flags, allergen alerts, Meat Check and Vegan/Vegetarian status are information calculated from the product label and product databases. AI-read label data can contain mistakes. These are <strong>not medical advice</strong> and do not diagnose, treat or prevent any condition. Product data can be incomplete or out of date; always check the product's own label, especially for allergies. If you have a health condition or allergy, follow your doctor's advice.</p>
+<h2>9. Data security</h2>
+<p>Data stored by the App is kept in the App's private storage on your device, protected by Android's app sandbox. All network requests made by the App use encrypted (HTTPS) connections; the App does not use cleartext traffic. Firebase App Check helps ensure AI requests come from the real App.</p>
+<h2>10. Children's privacy</h2>
+<p>The App is a general-audience food information tool and is not directed at children under 13. We do not knowingly collect personal information from anyone.</p>
+<h2>11. Changes to this policy</h2>
 <p>If we change this policy, the updated version will be posted at this same address with a new effective date. Significant changes will also be noted in the App's update notes on Google Play.</p>
-<h2>11. Contact us</h2>
-<p>If you have questions about this Privacy Policy, contact the developer:</p>
+<h2>12. Contact us and data deletion</h2>
+<p>If you have questions about this Privacy Policy, or want to request deletion of data associated with your use of the App, contact the developer:</p>
 <p><strong>Bot App</strong></p>
 <p>Email: <strong>azizullahkhanlkl@gmail.com</strong></p>
+<p>Data stored on your device is deleted when you uninstall the App or clear its storage.</p>
 
 </body>
 </html>
